@@ -1,0 +1,19 @@
+{
+  "name": "learnharness-practice-confetti",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LearnHarness community plugin: opt-in confetti when you solve a practice problem.",
+  "license": "AGPL-3.0-only",
+  "author": "itsmeonli",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.cjs tests/*.test.mjs",
+    "install:local": "npm run build && node scripts/install-plugin-local.mjs",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "canvas-confetti": "1.9.4",
+    "esbuild": "0.28.2"
+  }
+}

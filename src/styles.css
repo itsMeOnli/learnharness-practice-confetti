@@ -1,0 +1,32 @@
+/* Practice Confetti. Everything is prefixed pc-. */
+.pc-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 2147483000;
+}
+
+/* Reduced motion: a soft green glow at the window edge that fades in and out. */
+.pc-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2147483000;
+  box-shadow: inset 0 0 90px 12px color-mix(in srgb, #22c55e 55%, transparent);
+  opacity: 0;
+  animation: pc-glow 1.3s ease-in-out forwards;
+}
+@keyframes pc-glow {
+  0% { opacity: 0; }
+  30% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.pc-settings { display: flex; flex-direction: column; gap: 12px; }
+.pc-test { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.pc-test-label { font-size: 0.875rem; font-weight: 500; }
+.pc-test-hint { font-size: 0.8125rem; color: var(--muted-foreground, inherit); opacity: 0.85; }
+.pc-error { color: var(--destructive, #d33); font-size: 0.8125rem; margin: 0; }
+.pc-error:empty { display: none; }
