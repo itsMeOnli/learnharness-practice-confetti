@@ -2,6 +2,7 @@
 const { createWatcher } = require('./lib/watcher.cjs');
 
 /** Backend: watch practice sessions, tell the frontend when a problem is solved. */
+/** @param {import('learnharness-plugin-api').PluginBackendContext} ctx */
 function activate(ctx) {
   const alive = () => !ctx.signal.aborted;
   const log = error => { if (alive()) console.warn('[practice-confetti]', error?.message ?? error); };

@@ -17,6 +17,7 @@ function child(...parents) {
 }
 const errorText = e => (e && e.message ? e.message : String(e));
 
+/** @param {import('learnharness-plugin-api').PluginFrontendContext} ctx */
 export function activate(ctx) {
   const celebrator = createCelebrator();
   ctx.cleanup(() => celebrator.dispose());
@@ -30,7 +31,8 @@ export function activate(ctx) {
 
   ctx.onNotification(event => {
     if (event.topic !== 'celebrate') return;
-    const chatId = event.data && typeof event.data.chatId === 'string' ? event.data.chatId : null;
+    const data = /** @type {{ chatId?: unknown } | undefined} */ (event.data);
+    const chatId = data && typeof data.chatId === 'string' ? data.chatId : null;
     if (!chatId || !showingChat(ctx.app.pathname(), chatId)) return;
     if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return;
     celebrator.fire(settings.intensity);
@@ -54,6 +56,7 @@ export function activate(ctx) {
       try { publish(await ctx.call('save-settings', patch)); error.textContent = ''; }
       catch (e) { error.textContent = errorText(e); throw e; }
     };
+    /** @returns {import('learnharness-plugin-api').PluginSettingsRow[]} */
     const schema = () => [
       { key: 'withHints', type: 'toggle', label: 'Celebrate "solved with hints"', description: 'Off: only problems solved without hints get confetti.', value: settings.withHints, onChange: v => save({ withHints: v }) },
       { key: 'intensity', type: 'dropdown', label: 'Intensity', value: settings.intensity,

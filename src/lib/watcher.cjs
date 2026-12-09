@@ -24,7 +24,7 @@ function validateSettings(patch, old) {
  * solved problem. `alive()` turns false when the activation ends: no file
  * write or emit happens after that.
  */
-function createWatcher({ learning, dir, emit, alive = () => true, log = () => {} }) {
+function createWatcher({ learning, dir, emit, alive = () => true, log = (_error) => {} }) {
   const seenFile = path.join(dir, 'seen.json');
   const settingsFile = path.join(dir, 'settings.json');
 
