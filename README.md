@@ -19,12 +19,12 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif" alt="Confetti bursting from both bottom corners over the LearnHarness settings page" width="720">
+  <img src="assets/demo.gif" alt="Answering a practice problem in LearnHarness: when it is marked solved, confetti bursts up from both bottom corners of the window" width="860">
 </p>
 
 **Solve a practice problem in [LearnHarness](https://github.com/amosblomqvist/learnharness), get a burst of confetti.**
-Two cannons fire up and inward from the bottom corners, then a smaller second wave. No sound, no model calls,
-nothing sent anywhere. LearnHarness itself only shows a quiet "Solved" badge, on purpose; this plugin is the
+Two cannons fire up and inward from the bottom corners of the window, then a smaller second wave. No sound, no model
+calls, nothing sent anywhere. LearnHarness itself only shows a quiet "Solved" badge, on purpose; this plugin is the
 opt-in fun version.
 
 - **Once per problem.** Reopening the session never fires again, and problems solved before you installed it never fire.
