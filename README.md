@@ -23,14 +23,7 @@
 </p>
 
 **Solve a practice problem in [LearnHarness](https://github.com/amosblomqvist/learnharness), get a burst of confetti.**
-Two cannons fire up and inward from the bottom corners of the window, then a smaller second wave. No sound, no model
-calls, nothing sent anywhere. LearnHarness itself only shows a quiet "Solved" badge, on purpose; this plugin is the
-opt-in fun version.
-
-- **Once per problem.** Reopening the session never fires again, and problems solved before you installed it never fire.
-- **Only where you're looking.** It fires only in the window showing that practice session, never in teaching sessions or on other pages.
-- **Only real solves.** *Solved* always counts and *solved with hints* is your choice. *Moved on* and *surrendered* never count.
-- **Stays out of the way.** Clicks pass through, and it's gone in about three seconds. With reduced motion on, you get a soft green edge glow instead.
+Two cannons fire up and inward from the bottom corners of the window, then a smaller second wave.
 
 ## Install
 
