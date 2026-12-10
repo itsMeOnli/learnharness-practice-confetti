@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Practice Confetti — confetti when you solve a practice problem in LearnHarness">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1280" height="320" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <circle cx="169" cy="226" r="4" fill="#ff3b5c" opacity="0.85"/>
+    <rect x="192" y="230" width="12" height="5" rx="1.5" fill="#22d36b" opacity="0.84" transform="rotate(9 192 230)"/>
+    <rect x="92" y="210" width="10" height="7" rx="1.5" fill="#ff3b5c" opacity="0.89" transform="rotate(144 92 210)"/>
+    <circle cx="38" cy="119" r="4" fill="#a25bff" opacity="0.72"/>
+    <rect x="107" y="143" width="10" height="6" rx="1.5" fill="#ff8a00" opacity="0.75" transform="rotate(148 107 143)"/>
+    <rect x="49" y="231" width="14" height="7" rx="1.5" fill="#ff3b5c" opacity="0.96" transform="rotate(158 49 231)"/>
+    <rect x="167" y="195" width="10" height="7" rx="1.5" fill="#ff5ccf" opacity="0.81" transform="rotate(92 167 195)"/>
+    <rect x="110" y="169" width="10" height="6" rx="1.5" fill="#ff8a00" opacity="0.8" transform="rotate(30 110 169)"/>
+    <rect x="87" y="229" width="14" height="7" rx="1.5" fill="#ff3b5c" opacity="0.93" transform="rotate(171 87 229)"/>
+    <rect x="88" y="91" width="12" height="7" rx="1.5" fill="#4f6bff" opacity="0.64" transform="rotate(177 88 91)"/>
+    <circle cx="47" cy="238" r="6" fill="#ff5ccf" opacity="0.97"/>
+    <rect x="29" y="176" width="12" height="5" rx="1.5" fill="#4f6bff" opacity="0.84" transform="rotate(43 29 176)"/>
+    <rect x="126" y="230" width="12" height="5" rx="1.5" fill="#22d36b" opacity="0.9" transform="rotate(101 126 230)"/>
+    <circle cx="101" cy="231" r="6" fill="#1fb8ff" opacity="0.93"/>
+    <circle cx="120" cy="212" r="4" fill="#4f6bff" opacity="0.87"/>
+    <rect x="124" y="248" width="12" height="7" rx="1.5" fill="#22d36b" opacity="0.93" transform="rotate(168 124 248)"/>
+    <rect x="119" y="236" width="14" height="7" rx="1.5" fill="#ffd400" opacity="0.92" transform="rotate(107 119 236)"/>
+    <circle cx="171" cy="229" r="6" fill="#ff3b5c" opacity="0.86"/>
+    <rect x="111" y="267" width="12" height="7" rx="1.5" fill="#22d36b" opacity="0.97" transform="rotate(112 111 267)"/>
+    <rect x="114" y="272" width="12" height="7" rx="1.5" fill="#ffd400" opacity="0.98" transform="rotate(137 114 272)"/>
+    <rect x="23" y="242" width="12" height="7" rx="1.5" fill="#a25bff" opacity="0.99" transform="rotate(38 23 242)"/>
+    <rect x="183" y="224" width="12" height="5" rx="1.5" fill="#ff5ccf" opacity="0.84" transform="rotate(119 183 224)"/>
+    <circle cx="49" cy="221" r="4" fill="#1fb8ff" opacity="0.94"/>
+    <rect x="207" y="193" width="10" height="7" rx="1.5" fill="#4f6bff" opacity="0.77" transform="rotate(37 207 193)"/>
+    <circle cx="84" cy="195" r="6" fill="#ff8a00" opacity="0.87"/>
+    <rect x="177" y="219" width="14" height="6" rx="1.5" fill="#22d36b" opacity="0.83" transform="rotate(136 177 219)"/>
+    <circle cx="135" cy="133" r="6" fill="#22d36b" opacity="0.71"/>
+    <rect x="199" y="119" width="12" height="6" rx="1.5" fill="#22d36b" opacity="0.64" transform="rotate(177 199 119)"/>
+    <rect x="122" y="92" width="10" height="5" rx="1.5" fill="#4f6bff" opacity="0.64" transform="rotate(93 122 92)"/>
+    <circle cx="1179" cy="161" r="6" fill="#ff5ccf" opacity="0.79"/>
+    <rect x="1088" y="104" width="14" height="5" rx="1.5" fill="#4f6bff" opacity="0.62" transform="rotate(164 1088 104)"/>
+    <rect x="1142" y="100" width="10" height="7" rx="1.5" fill="#a25bff" opacity="0.64" transform="rotate(118 1142 100)"/>
+    <rect x="1138" y="260" width="12" height="7" rx="1.5" fill="#ff3b5c" opacity="0.93" transform="rotate(38 1138 260)"/>
+    <circle cx="1157" cy="249" r="4" fill="#ff5ccf" opacity="0.93"/>
+    <rect x="1224" y="137" width="14" height="5" rx="1.5" fill="#ff3b5c" opacity="0.75" transform="rotate(166 1224 137)"/>
+    <rect x="1080" y="214" width="12" height="7" rx="1.5" fill="#22d36b" opacity="0.8" transform="rotate(7 1080 214)"/>
+    <rect x="1167" y="218" width="10" height="5" rx="1.5" fill="#1fb8ff" opacity="0.89" transform="rotate(139 1167 218)"/>
+    <rect x="1120" y="79" width="14" height="6" rx="1.5" fill="#ff5ccf" opacity="0.59" transform="rotate(169 1120 79)"/>
+    <rect x="1085" y="133" width="14" height="6" rx="1.5" fill="#4f6bff" opacity="0.67" transform="rotate(174 1085 133)"/>
+    <rect x="1217" y="88" width="10" height="5" rx="1.5" fill="#ff3b5c" opacity="0.65" transform="rotate(63 1217 88)"/>
+    <rect x="1123" y="171" width="14" height="7" rx="1.5" fill="#ff8a00" opacity="0.77" transform="rotate(113 1123 171)"/>
+    <rect x="1094" y="183" width="12" height="7" rx="1.5" fill="#ff5ccf" opacity="0.77" transform="rotate(130 1094 183)"/>
+    <rect x="1203" y="78" width="10" height="7" rx="1.5" fill="#ff8a00" opacity="0.62" transform="rotate(100 1203 78)"/>
+    <circle cx="1253" cy="198" r="4" fill="#1fb8ff" opacity="0.89"/>
+    <rect x="1125" y="249" width="14" height="5" rx="1.5" fill="#a25bff" opacity="0.9" transform="rotate(124 1125 249)"/>
+    <rect x="1203" y="224" width="12" height="6" rx="1.5" fill="#a25bff" opacity="0.93" transform="rotate(86 1203 224)"/>
+    <rect x="1221" y="234" width="14" height="5" rx="1.5" fill="#4f6bff" opacity="0.96" transform="rotate(141 1221 234)"/>
+    <circle cx="1153" cy="189" r="4" fill="#1fb8ff" opacity="0.83"/>
+    <circle cx="1241" cy="193" r="5" fill="#a25bff" opacity="0.88"/>
+    <rect x="1146" y="186" width="12" height="5" rx="1.5" fill="#ff5ccf" opacity="0.82" transform="rotate(179 1146 186)"/>
+    <circle cx="1190" cy="89" r="6" fill="#ff8a00" opacity="0.64"/>
+    <rect x="1235" y="232" width="10" height="6" rx="1.5" fill="#22d36b" opacity="0.96" transform="rotate(17 1235 232)"/>
+    <rect x="1178" y="277" width="10" height="7" rx="1.5" fill="#a25bff" opacity="0.99" transform="rotate(68 1178 277)"/>
+    <rect x="1108" y="147" width="14" height="5" rx="1.5" fill="#22d36b" opacity="0.72" transform="rotate(74 1108 147)"/>
+    <rect x="1130" y="230" width="14" height="7" rx="1.5" fill="#1fb8ff" opacity="0.88" transform="rotate(9 1130 230)"/>
+    <circle cx="1208" cy="138" r="4" fill="#ff5ccf" opacity="0.75"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="24" fill="none" stroke="#d0d7de"/>
+  <text x="640" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#1f2328" letter-spacing="-1.5">Practice Confetti</text>
+  <text x="640" y="218" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" fill="#59636e">Confetti when you solve a practice problem in LearnHarness</text>
+</svg>

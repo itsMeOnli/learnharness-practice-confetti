@@ -1,76 +1,89 @@
-# Practice Confetti — LearnHarness plugin
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Practice Confetti: confetti when you solve a practice problem in LearnHarness" width="100%">
+  </picture>
+</p>
 
-A burst of confetti when you solve a practice problem in [LearnHarness](https://github.com/amosblomqvist/learnharness).
-It's an opt-in bit of fun: LearnHarness itself only shows a quiet "Solved" badge, and that's on purpose.
-Install this plugin if you want more.
+<p align="center">
+  <a href="#install"><strong>Install</strong></a> &middot;
+  <a href="#settings"><strong>Settings</strong></a> &middot;
+  <a href="#how-it-works"><strong>How it works</strong></a> &middot;
+  <a href="https://github.com/itsMeOnli/learnharness-practice-confetti/releases"><strong>Releases</strong></a>
+</p>
 
-## What it does
+<p align="center">
+  <a href="https://github.com/itsMeOnli/learnharness-practice-confetti/releases/latest"><img src="https://img.shields.io/github/v/release/itsMeOnli/learnharness-practice-confetti?style=flat-square" alt="Latest release"></a>
+  <a href="https://github.com/amosblomqvist/learnharness"><img src="https://img.shields.io/badge/LearnHarness-0.8.0%2B-8250df?style=flat-square" alt="Requires LearnHarness 0.8.0 or newer"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square" alt="License: AGPL-3.0"></a>
+</p>
 
-- The confetti fires from the two bottom corners of the window, angled up and inward, followed by a smaller
-  second wave. The colours are bright and the same in light and dark themes. There is no sound.
-- **Once per problem.** Reopening or reloading the session never fires it again. Problems you solved before
-  installing the plugin (or while it was off) never fire.
-- **Only when you're looking.** It fires only in a window that is showing that practice session. It never
-  fires in teaching sessions, on another page, or in a hidden window.
-- **Solved** always celebrates. **Solved with hints** celebrates only if you turn that on. **Moved on**,
-  **surrendered** and **dismissed** never do.
-- **Reduced motion:** if your system asks for reduced motion, you get a brief soft green glow at the edge of
-  the window instead of confetti.
-- The confetti never blocks clicks and is removed after a few seconds.
+<p align="center">
+  <img src="assets/demo.gif" alt="Confetti bursting from both bottom corners over the LearnHarness settings page" width="720">
+</p>
+
+**Solve a practice problem in [LearnHarness](https://github.com/amosblomqvist/learnharness), get a burst of confetti.**
+Two cannons fire up and inward from the bottom corners, then a smaller second wave. No sound, no model calls,
+nothing sent anywhere. LearnHarness itself only shows a quiet "Solved" badge, on purpose; this plugin is the
+opt-in fun version.
+
+- **Once per problem.** Reopening the session never fires again, and problems solved before you installed it never fire.
+- **Only where you're looking.** It fires only in the window showing that practice session, never in teaching sessions or on other pages.
+- **Only real solves.** *Solved* always counts and *solved with hints* is your choice. *Moved on* and *surrendered* never count.
+- **Stays out of the way.** Clicks pass through, and it's gone in about three seconds. With reduced motion on, you get a soft green edge glow instead.
 
 ## Install
 
-Requires LearnHarness **0.8.0** or newer.
+1. Download `practice-confetti-v1.0.0.zip` from the [latest release](https://github.com/itsMeOnli/learnharness-practice-confetti/releases/latest).
+2. Unzip its files into `<plugins folder>/practice-confetti/dist/`, so that `dist/manifest.json` exists.
+   The plugins folder is shown in **Settings → Community plugins**. On macOS it is
+   `~/Library/Application Support/LearnHarness/data/plugins/`.
+3. In **Settings → Community plugins**, refresh and enable **Practice Confetti**.
 
-**From a release (no build):** download `practice-confetti-v1.0.0.zip` from
-[Releases](https://github.com/itsmeonli/learnharness-practice-confetti/releases). Unzip the files into
-`<plugins folder>/practice-confetti/dist/` so that `dist/manifest.json` exists. Then refresh
-**Settings → Community plugins** and enable **Practice Confetti**.
+> [!NOTE]
+> Requires LearnHarness **0.8.0** or newer. When updating, replace only `dist/` (your settings live in the sibling `data/`) and restart the app.
 
-**From source:**
+<details>
+<summary>Build from source</summary>
 
 ```sh
-git clone https://github.com/itsmeonli/learnharness-practice-confetti.git "<plugins folder>/practice-confetti"
+git clone https://github.com/itsMeOnli/learnharness-practice-confetti.git "<plugins folder>/practice-confetti"
 cd "<plugins folder>/practice-confetti"
 npm ci
-npm run build
+npm run build      # builds straight into dist/
 ```
 
-Restart LearnHarness after updating code that is already loaded.
+</details>
 
 ## Settings
 
-| Setting | Default |
-| --- | --- |
-| Celebrate "solved with hints" | Off |
-| Intensity (low / normal / high = ×0.5 / ×1 / ×1.6 particles) | Normal |
-| Test confetti | Plays the effect right there |
+| Setting | Default | |
+| --- | --- | --- |
+| Celebrate "solved with hints" | Off | Also celebrate problems you solved after hints |
+| Intensity | Normal | Low / Normal / High = ×0.5 / ×1 / ×1.6 particles |
+| Test confetti | | Plays the effect right there |
 
-## How it works, and a caveat
+## How it works
 
-LearnHarness's practice agent ends each problem by calling an internal tool named `conclude`, with an
-outcome. After each turn is saved, the plugin's backend re-reads that practice session, looks for
-`conclude` calls it hasn't seen, and tells the frontend to celebrate. A call the app rejected doesn't count.
-Seen call IDs are kept in `data/seen.json` (the newest 2000).
+LearnHarness's practice agent ends every problem by calling its `conclude` tool with an outcome. After each saved
+turn, the plugin's backend re-reads that practice session and looks for `conclude` calls it hasn't seen before.
+It ignores calls the app rejected, and for a real solve it tells the frontend to celebrate. Seen call IDs are kept
+in `data/seen.json` (the newest 2000).
 
-`conclude` is **internal to LearnHarness**, not part of the plugin API. If a future version renames it or
-changes how it's saved, this plugin will simply stop firing. It won't break anything.
-
-No model calls, no network access. The plugin reads your practice sessions locally and stores only call IDs
-and its two settings.
+> [!WARNING]
+> `conclude` is an internal LearnHarness tool, not part of the plugin API. If a future version renames it,
+> the plugin simply stops firing. Nothing else breaks.
 
 ## Development
 
 ```sh
 npm ci
-npm test          # node --test: outcome filter, dedupe, first-run backfill, route matching, burst shape
-npm run build     # → dist/ (canvas-confetti is bundled into main.js)
-npm run package   # → release/practice-confetti-v<version>.zip
+npm test           # outcome filter, dedupe, first-run backfill, route matching, burst shape
+npm run build      # → dist/ (canvas-confetti bundled into main.js)
+npm run package    # → release/practice-confetti-v<version>.zip
 ```
 
-## Licence
+## License
 
-AGPL-3.0-only. See [LICENSE](LICENSE).
-
-Bundles [canvas-confetti](https://github.com/catdad/canvas-confetti) 1.9.4 by Kiril Vatev (ISC licence).
-The "Raycast-style" look is inspired by Raycast's confetti. Raycast's code isn't public, so none of it is used.
+[AGPL-3.0-only](LICENSE). Bundles [canvas-confetti](https://github.com/catdad/canvas-confetti) by Kiril Vatev (ISC).
+The look is inspired by Raycast's confetti; Raycast's code isn't public, and none of it is used.
